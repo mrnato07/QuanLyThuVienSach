@@ -11,6 +11,7 @@
 7. [Hướng dẫn mở project và chạy chương trình](#7-hướng-dẫn-mở-project-và-chạy-chương-trình)
 8. [Biên dịch và chạy bằng terminal](#8-biên-dịch-và-chạy-bằng-terminal)
 9. [Thông tin tác giả](#9-thông-tin-tác-giả)
+10. [Bài tập tuần 11 – Tính chất đa hình trong OOP](#10-bài-tập-tuần-11--tính-chất-đa-hình-trong-oop)
 
 ---
 
@@ -158,3 +159,24 @@ java -cp Tuan3 ThuVien
 
 - **GitHub:** [mrnato07](https://github.com/mrnato07)
 - **Repository:** [QuanLyThuVienSach](https://github.com/mrnato07/QuanLyThuVienSach)
+
+## 10. Bài tập tuần 11 – Tính chất đa hình trong OOP
+
+1. **Nhận diện đa hình trong các tuần trước.** Tuần 9 có hai lớp con ghi đè `hienThiThongTin()`. Tuần 10 duyệt `ArrayList<Sach>` và gọi phương thức hiển thị của từng loại sách.
+2. **Nạp chồng `themSach()` (Method Overloading).** Một phiên bản nhận đối tượng `Sach` có sẵn. Hai phiên bản còn lại nhận các thông tin chung của sách và khác kiểu tham số cuối.
+3. **Thêm hai loại sách.** Tham số cuối `double thue` dùng để tạo sách tham khảo. Tham số cuối `String tinhTrangMoiCu` dùng để tạo sách giáo khoa (`1` là mới, `0` là cũ).
+4. **Lưu các đối tượng đa hình.** `ArrayList<Sach>` trong `DSSach` chứa được cả `SachGiaoKhoa` và `SachThamKhao` vì hai lớp đều kế thừa `Sach`.
+5. **Ghi đè phương thức tính thành tiền (Method Overriding).** Trong mã nguồn, phương thức này tên là `tinhThanhTien()`. Khi `getThanhTien()` gọi phương thức đó, Java chọn phiên bản của lớp con theo loại sách thực tế.
+6. **Tính tổng tiền.** `tinhTongTien()` duyệt danh sách và cộng kết quả `getThanhTien()` của từng sách.
+
+| File | Chức năng |
+| :--- | :--- |
+| [`Tuan11/ThuVien.java`](Tuan11/ThuVien.java) | Dùng lại `DSSach` của tuần 10 để thêm sách, hiển thị danh sách và tính tổng tiền. |
+| [`Tuan11/TestTuan11.java`](Tuan11/TestTuan11.java) | Chứa hàm `main`, dùng `Scanner` để nhập ba sách qua ba phiên bản `themSach()`, sau đó in danh sách và tổng tiền. |
+
+**Biên dịch và chạy Tuần 11** tại thư mục gốc của repository. Tuần 11 dùng các lớp của Tuần 10 nên cần biên dịch hai thư mục cùng nhau.
+
+```bash
+javac -encoding UTF-8 -d build-tuan11 Tuan10/*.java Tuan11/*.java
+java -cp build-tuan11 TestTuan11
+```
