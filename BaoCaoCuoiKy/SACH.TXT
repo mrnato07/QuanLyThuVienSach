@@ -1,0 +1,5 @@
+GK;GK01;Toán 6;Nguyễn An;2023;2024-09-01;50000;10;Giáo dục;1
+GK;GK02;Ngữ văn 7;Lê Hà;2022;2024-09-05;40000;10;Giáo dục;0
+GK;GK03;Lịch sử 8;Trần Minh;2023;2024-10-10;30000;4;Kim Đồng;1
+TK;TK01;Khám phá khoa học;Đỗ Lan;2021;2024-09-02;100000;3;Trẻ;20000
+TK;TK02;Thế giới động vật;Vũ Nam;2020;2024-10-03;200000;2;Kim Đồng;30000
